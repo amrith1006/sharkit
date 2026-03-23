@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shark IT | Post a Job</title>
+    <!-- Modern stylish font (Outfit) -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Post an opening on the Shark IT job portal.">
+</head>
+
+<body>
+    <div class="background-overlay"></div>
+
+    <header class="glass-header">
+        <div class="logo">
+            <span class="shark-icon">🦈</span> Shark IT
+        </div>
+        <nav>
+            <a href="index.html">Current Openings</a>
+            <a href="post-job.html" class="btn-primary">Post a Job</a>
+        </nav>
+    </header>
+
+    <main class="page-transition" style="padding-top: 4rem;">
+        <section id="post-job" class="post-job-section glass-panel">
+            <h2>Post a New Position</h2>
+            <form id="job-form">
+                <div class="input-group">
+                    <label for="title">Job Title</label>
+                    <input type="text" id="title" required placeholder="e.g. Senior Frontend Engineer">
+                </div>
+                <div class="input-group">
+                    <label for="company_name">Company Name</label>
+                    <input type="text" id="company_name" required placeholder="e.g. Shark IT">
+                </div>
+                <div class="input-group">
+                    <label for="location">Location</label>
+                    <input type="text" id="location" required placeholder="e.g. Remote, Ocean View">
+                </div>
+                <div class="input-group">
+                    <label for="description">Job Description</label>
+                    <textarea id="description" rows="4" required
+                        placeholder="Describe the role and requirements..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary" id="submit-btn"
+                    style="width: 100%; font-size: 1.1rem; padding: 1rem;">Post Job 🦈</button>
+            </form>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="index.html" style="color: var(--accent-blue); text-decoration: none; font-weight: 600;">&larr;
+                    Back to Job Listings</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Shark IT. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

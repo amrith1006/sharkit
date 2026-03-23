@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shark IT | Careers</title>
+    <!-- Modern stylish font (Outfit) -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Join Shark IT - Browse our current openings and dive into your next career.">
+</head>
+
+<body>
+    <div class="background-overlay"></div>
+
+    <header class="glass-header">
+        <div class="logo">
+            <span class="shark-icon">🦈</span> Shark IT
+        </div>
+        <nav>
+            <a href="index.html">Current Openings</a>
+            <a href="post-job.html" class="btn-primary">Post a Job</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Dive into your next career with <span>Shark IT</span></h1>
+            <p>Join an apex team of tech professionals building the future of the web.</p>
+        </section>
+
+        <section id="jobs" class="job-list-section">
+            <h2>Current Openings</h2>
+            <div id="job-container" class="job-grid">
+                <!-- Jobs will be dynamically injected here via JavaScript -->
+                <div class="loading">Loading positions...</div>
+            </div>
+        </section>
+
+        <div style="text-align: center; margin-top: 4rem;">
+            <a href="post-job.html" class="btn-primary" style="font-size: 1.2rem; padding: 1rem 3rem;">Post a New Job
+                🦈</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Shark IT. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
